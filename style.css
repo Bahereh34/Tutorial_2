@@ -119,12 +119,12 @@ body {
   padding: 0;
 }
 
-/* Make list items flow horizontally on large screens */
+
 .list-section {
   display: flex; 
   gap:var(--spacing-lg);
   flex-wrap: wrap;
-  align-items: stretch;
+  align-items: flex-start;
 }
 
 .list-item {
@@ -133,6 +133,38 @@ body {
   border-radius: 0.5rem;
   border: 1px solid var(--color-border);
   flex: 1 1 280px;
+}
+
+.list-item {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: flex-start;
+}
+
+.card-image {
+  width: 90px;
+  height: 90px;
+  background: #d9d9d9;
+  border-radius: 0.25rem;
+  flex: 0 0 90px;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.card-date {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-sm);
+}
+
+.card-body {
+  margin: 0;
+  color: var(--color-text-muted);
+  max-width: 40ch;
 }
 
 /* ===========================================
